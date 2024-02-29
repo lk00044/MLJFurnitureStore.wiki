@@ -1,4 +1,5 @@
 These are my initial thoughts. Leslie
+I have added some additional images to your iteration 0 docs @Leslie. Please let me know if you have questions/concerns.
 
 ## My DB 1 Rent Me Schema
 ![EERD_rentMe](https://github.com/jonathanuwg/MLJFurnitureStore/assets/139170132/0fa77073-ec5e-48c4-ab8e-d404e6cf2787)
