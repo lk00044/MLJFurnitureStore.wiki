@@ -6,7 +6,6 @@ Iteration 0 ERD, Mockups and Product Backlog (User Stories) PDF file [Iteration 
 
 Link to [Iteration 0 Submission Folder](https://drive.google.com/drive/folders/1injHmWc32NJPrPV8f0BIptliK_lYqLjb?usp=drive_link) in Google Drive
 
-  
-[Uploading Iteration 0 Submission.pdf…]()
+
 
 
